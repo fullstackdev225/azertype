@@ -1,0 +1,14 @@
+@mixin buttonStyle($color: $colorButton){
+    border: 2px solid $color;
+    background-color: $color;
+    padding: 5px;
+    color: $colorText;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 350ms;
+}
+
+@mixin buttonStyleHover($color: $colorButton){
+    border-color: lighten($color, 10);
+    background-color: lighten($color, 10);
+}

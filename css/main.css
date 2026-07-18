@@ -1,3 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Trebuchet MS";
+  background-color: rgba(217, 198, 198, 0.655);
+  text-align: center;
+}
 
+.btn {
+  border: 2px solid rgb(3, 4, 41);
+  background-color: rgb(3, 4, 41);
+  padding: 5px;
+  color: white;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 350ms;
+}
+.btn:hover {
+  border-color: rgb(6.4772727273, 8.6363636364, 88.5227272727);
+  background-color: rgb(6.4772727273, 8.6363636364, 88.5227272727);
+}
+
+.header {
+  color: rgb(11, 66, 204);
+}
+.header__title {
+  font-size: 3em;
+}
+
+.footer {
+  border: 2px solid rgb(11, 66, 204);
+  background-color: rgb(11, 66, 204);
+}
+.footer__text {
+  color: white;
+}
+
+.game-section {
+  border: 2px solid rgb(11, 66, 204);
+  background-color: rgb(11, 66, 204);
+  margin: auto;
+  width: 70%;
+  padding: 15px;
+  border-radius: 5px;
+}
+.game-section p {
+  color: white;
+}
+.game-section .proposition-lists label {
+  color: white;
+}
+.game-section .proposition-area {
+  border: 2px solid white;
+  background-color: white;
+  padding: 80px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 3em;
+  color: rgb(11, 66, 204);
+  font-weight: bold;
+  width: 70%;
+  margin: auto;
+}
+.game-section .player-area input {
+  color: rgb(11, 66, 204);
+  font-weight: bold;
+  width: 700px;
+  outline: none;
+  padding: 5px;
+  border-radius: 5px;
+  border-width: 0px;
+}
+.game-section .player-area input:focus {
+  border: 3px solid yellow;
+}
+.game-section .score-area {
+  color: white;
+}
 
 /*# sourceMappingURL=main.css.map */

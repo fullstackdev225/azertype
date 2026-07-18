@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>AzerType - L'application pour apprendre à saisir</title>
+        <link rel="stylesheet" href="css/main.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <h1 class="header__title">AzerType</h1>
+            <h2 class="header__subtitle">L'application pour apprendre à saisir</h2>
+            <p class="header__para">AzerType est une application en ligne pour apprendre à saisir en recopiant des propositions données</p>
+        </header><br><br>
+
+        <main>
+            <section class="game-section">
+                <p>
+                    Choissisez une option parmi celles qui s'affichent <br>
+                    ci-dessous et recopiez la proposition qui vous est donné.
+                </p>
+
+                <div class="proposition-lists">
+                    <input type="radio" name="option" id="word" value="word">
+                    <label for="word">Mots</label>
+                    <input type="radio" name="option" id="sentences">
+                    <label for="sentences">Phrases</label>
+                </div><br>
+
+                <div class="proposition-area">
+                </div><br>
+
+                <div class="player-area">
+                    <input type="text" name="user-proposition" id="user-proposition">
+                    <button id="btn-validate" class="btn">Valider</button>
+                </div><br>
+
+                <div class="score-area">
+                    Votre score : <span>0</span>
+                </div><br>
+
+                <div class="share-area">
+                    <button class="btn" id="btn-share">Partager</button>
+                </div>
+            </section>
+        </main><br><br>
+
+        <footer class="footer">
+            <p class="footer__text">
+                @copyright2026 - AzerType. Tous droits reservés.
+            </p>
+        </footer>
+    </body>
+</html>

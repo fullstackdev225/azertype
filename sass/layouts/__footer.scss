@@ -1,0 +1,8 @@
+.footer{
+    border: 2px solid $colorPrimary;
+    background-color: $colorPrimary;
+    
+     &__text{
+        color: $colorText;
+     }
+}

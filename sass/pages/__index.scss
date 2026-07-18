@@ -1,0 +1,51 @@
+.game-section{
+    border: 2px solid $colorPrimary;
+    background-color: $colorPrimary;
+    margin: auto;
+    width: 70%;
+    padding: 15px;
+    border-radius: 5px;
+
+    p{
+        color: $colorText;
+    }
+
+    .proposition-lists{
+        label{
+            color: $colorText;
+        }
+    }
+
+    .proposition-area{
+        border: 2px solid $colorText;
+        background-color: $colorText;
+        padding: 80px;
+        border-radius: 10px;
+        text-align: center;
+        font-size: 3em;
+        color: $colorPrimary;
+        font-weight: bold;
+        width: 70%;
+        margin: auto;
+    }
+
+    .player-area{
+        input{
+            color: $colorPrimary;
+            font-weight: bold;
+            width: 700px;
+            outline: none;
+            padding: 5px;
+            border-radius: 5px;
+            border-width: 0px;
+
+            &:focus{
+                border: 3px solid yellow;
+            }
+        }
+    }
+
+    .score-area{
+        color: $colorText;
+    }
+}
