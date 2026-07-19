@@ -76,5 +76,10 @@ body {
 .game-section .score-area {
   color: white;
 }
+.game-section .share-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
 /*# sourceMappingURL=main.css.map */

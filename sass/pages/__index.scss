@@ -45,7 +45,14 @@
         }
     }
 
+
     .score-area{
         color: $colorText;
+    }
+
+    .share-area{
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 }
