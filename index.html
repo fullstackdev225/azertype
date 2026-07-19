@@ -42,6 +42,20 @@
                     Votre score : <span>0</span>
                 </div><br>
 
+                <dialog class="modal">
+                    <h1>Partager votre score</h1>
+                    <button class="btn" id="btn-close">Fermer</button><br><br>
+                    <form class="form">
+                        <label for="name" class="form__label">Votre nom</label><br>
+                        <input type="text" name="name" minlength="2" id="name" required class="form__input"><br><br>
+
+                        <label for="mail" class="form__label">A qui voulez-vous envoyez <br> votre score?</label><br>
+                        <input type="email" name="mail" id="mail" required class="form__input"><br><br>
+
+                        <button class="btn">Envoyer</button>
+                    </form>
+                </dialog>
+
                 <div class="share-area">
                     <button class="btn" id="btn-share">Partager</button>
                 </div>

@@ -12,6 +12,25 @@ function displayProposition(proposition){
 }
 
 
+function emailValidation(email){
+    let rexgex = new RegExp("[a-z0-9._-]@+[a-z0-9._-]+\\.[a-z0-9._-]+");
+    
+    let result = rexgex.test(email);
+    if(result){
+        return true;
+    }
+     else{
+        return false;
+     }
+}
+
+
+function sendScore(email, name, score){
+    let mailto = `mailto:${email}?Subject=Partage de score&body=Bonjour je me nomme ${name} et je voudrais partager le score ${score} que j'ai obtenue à la fin du jeu.`;
+    location.href = mailto;
+}
+
+
 function main(){
     //declare variables...
     let score = 0;
@@ -68,7 +87,39 @@ function main(){
         }
     });
 
-    
+
+    /* opening and closing modal */
+
+    const modal = document.querySelector(".modal");
+    const buttonClose = document.getElementById("btn-close");
+
+    shareButton.addEventListener("click", () => {
+        modal.showModal();
+    });
+
+    buttonClose.addEventListener("click", () => {
+        modal.close();
+    });
+
+    //sending score...
+    const form = document.querySelector(".form");
+    form.addEventListener("submit", (event) => {
+        //we stop prevent default...
+        event.preventDefault();
+
+        //we getting user informations...
+        const userName = document.getElementById("name").value;
+        const email = document.getElementById("mail").value;
+        const userScore = `${score} / ${totalScore}`;
+
+        //we make verifications...
+        if(emailValidation(email)){
+            sendScore(email, userName, userScore);
+        }
+         else{
+            alert("Entrez une adresse e-mail valide !");
+         }
+    })
 
     //display score...
     displayScore(score, totalScore);
