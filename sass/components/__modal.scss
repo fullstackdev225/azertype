@@ -1,0 +1,24 @@
+.modal{
+    border: 2px solid $colorPrimary;
+    background-color: $colorPrimary;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+
+    h1{
+        color: $colorText;
+    }
+
+    .form{
+        &__label{
+            color: $colorText;
+        }
+
+        &__input{
+            width: 350px;
+            color: $colorPrimary;
+            font-weight: bold;
+            padding: 3px;
+        }
+    }
+}
